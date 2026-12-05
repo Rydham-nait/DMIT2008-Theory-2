@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Rydham - Web Development Portfolio",
+    "description": "I am a web development student passionate about creating responsive, accessible and user-friendly websites using modern web technologies.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
@@ -11,85 +11,67 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Rydham",
+    "jobTitle": "Web Development Student",
+    "worksFor": "Independent Projects",
+    "location": "Canada",
+    "countryCode": "CA",
+    "nationality": "",
+    "publisherName": "Rydham",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://github.com/Rydham-nait"
     ]
   },
   "intro": {
-    "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "welcomeLabel": "Welcome to my portfolio",
+    "name": "Rydham",
+    "summary": "A web development student passionate about building responsive, creative and user-friendly websites.",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "ariaLabel": "linkedin profile",
-        "screenReaderLabel": "Linkedin Profile",
-        "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://github.com/Rydham-nait"
       }
     ],
     "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
+      "url": "https://github.com/Rydham-nait",
       "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
+      "imageAlt": "Visit my GitHub profile"
     },
     "image": {
       "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "alt": "Portfolio avatar illustration"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, I'm Rydham, a web development student interested in front-end and back-end development.",
+    "toolsIntro": "Some of the technologies I work with include:",
     "tools": [
+      "HTML",
+      "CSS",
       "JavaScript",
       "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "Next.js",
+      "PHP",
+      "MySQL",
+      "WordPress",
+      "Tailwind CSS"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "I enjoy designing websites, exploring new technologies and creating digital experiences that are easy to use. I am interested in responsive design, accessibility and improving my development skills through practical projects.",
+    "approach": "My approach is to understand project requirements, choose suitable technologies and create clean, functional and user-friendly websites. I enjoy learning new skills and solving problems through development."
   },
   "contacts": {
-    "title": "Let's start working together!",
+    "title": "Let's connect!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "",
+    "location": "Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
-        "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "label": "Github",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "label": "GitHub",
+        "url": "https://github.com/Rydham-nait"
       }
     ]
   },
@@ -101,14 +83,14 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Currently learning web development and working on portfolio projects."
   },
   "sections": {
     "schoolAssignment": {
       "title": "DMIT-2008 Theory 2",
       "href": "https://www.nait.ca/nait/marketing/new-media-and-it-programs",
       "target": "_blank",
-      "placeholder": "Final Graduating Class"
+      "placeholder": "Deployment and Testing Assignment"
     },
     "comingSoon": {
       "title": "Coming Soon",
